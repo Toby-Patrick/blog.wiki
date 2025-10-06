@@ -1,4 +1,4 @@
-<a href="https://ibb.co/q3wcndHP"><img src="https://i.ibb.co/NdzJ3s0H/Best-Cloud-Platforms-for-Deploying-Kimi-K2-Models.jpg" alt="Best-Cloud-Platforms-for-Deploying-Kimi-K2-Models" border="0"></a>
+<img src="https://i.ibb.co/NdzJ3s0H/Best-Cloud-Platforms-for-Deploying-Kimi-K2-Models.jpg" alt="image" border="0"></a>
 
 <div class="modal-body">
 <div class="cplm-post">
